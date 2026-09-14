@@ -1,18 +1,17 @@
 # Hey there! 👋
 
-I'm eL, an application development retrainer based in Germany.
+## I'm Luigi but you can call me Gigi.
 
-I create and build whatever i can imagine.
+I am currently in an internship in the public service for my retraining as an it specialist.
+Actually working with c# and .net but i also know how to work with java and springboot (i guess).
 
-If an idea pops into my head, chances are I'll build it and ship it.
+### Fun Facts:
 
-My main tech stack is spring, docker, html, css, c#, javascript and java.
+* I grew up speaking three languages and now speak (more or less) six.
+* I love stuffed vine leaves, but doing an ketogenic diet.
+* Dragonball is my favourite anime, but i love many mores.
+* I don't have a favourite hobby. I'm glad to be here and trying new things.
 
-I' am looking for an interesting internship based in Augsburg or near to Munich.
+#### Oh your computer doesn't work? Did you try to turn it off and on again?
 
-#### Fun Facts:
-
-  - I grew up speaking three languages and now speak (more or less) six
-  - I love stuffed vine leaves
-  - Dragonball is my favourite anime
-  - Hobbies: gym, 8-ball poolbillard, anime
+If you want to stalk me, you can have a look on my [LinkedIn](https://www.linkedin.com/in/luigidanho)
